@@ -14,10 +14,12 @@
 
   programs.git = {
     enable = true;
-    userName = "James Hollowell";
-    userEmail = "jamesthollowell@gmail.com";
 
-    extraConfig = {
+    settings = {
+      user = {
+        name = "James Hollowell";
+        email = "james@jbhollowell.com";
+      };
       init.defaultBranch = "main";
       push.autoSetupRemote = true;
       help.autocorrect = "prompt";
