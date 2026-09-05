@@ -29,7 +29,7 @@
   # Work-in-progress: refer to parent/sibling flakes in the same repository
   # inputs.c-hello.url = "path:../c-hello";
 
-  outputs = all @ {
+  outputs = {
     self,
     nixpkgs,
     allout58-dotfiles,

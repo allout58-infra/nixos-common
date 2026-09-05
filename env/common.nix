@@ -22,13 +22,6 @@
       LC_TIME = "en_US.UTF-8";
     };
 
-    # Replaced by nh cleaning
-    # nix.gc = {
-    #   automatic = lib.mkDefault true;
-    #   dates = lib.mkDefault "monthly";
-    #   options = lib.mkDefault "--delete-older-than 30d";
-    # };
-
     # Enable experimental features in Nixpkgs.
     nix.settings = {
       # Manual optimise storage: nix-store --optimise
@@ -36,9 +29,6 @@
       auto-optimise-store = true;
       experimental-features = ["nix-command" "flakes"];
     };
-
-    # Adds utility functions to make building PS1 easier
-    # programs.git.prompt.enable = true;
 
     programs.nh = {
       enable = true;
@@ -48,21 +38,13 @@
       };
     };
 
-    #     programs.bash = {
-    #promptInit = "PS1=\"\t \[\e[37m\][\[\e[m\]\[\e[32m\]\u\[\e[m\]@\[\e[32m\]\h\[\e[m\]] \w \[\e[33m\]\`_git_ps1\`\[\e[m\] \[\e[37m\]\\$\[\e[m\] \"";
-    #       undistractMe = {
-    #         enable = true;
-    #         playSound = true;
-    #       };
-    #     };
-
     # Allow unfree packages
     nixpkgs.config.allowUnfree = true;
 
-    environment.systemPackages = with pkgs; [
-      vim
-      curl
-      git
+    environment.systemPackages = [
+      pkgs.vim
+      pkgs.curl
+      pkgs.git
     ];
 
     environment.variables.EDITOR = "vim";

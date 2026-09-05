@@ -28,9 +28,9 @@ in {
   services.desktopManager.plasma6.enable = true;
 
   # Configure keymap in X11
-  services.xserver = {
+  services.xserver.xkb = {
     layout = "us";
-    xkbVariant = "";
+    variant = "";
   };
 
   programs.kdeconnect.enable = true;
@@ -38,7 +38,6 @@ in {
   environment.systemPackages = with pkgs; [
     kdePackages.kalk
     kdePackages.plasma-vault
-    #     kdePackages.kamoso
     kdePackages.kate
     discover-wrapped # store
   ];

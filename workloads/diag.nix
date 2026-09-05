@@ -13,8 +13,5 @@
       htop
       iftop
     ];
-
-    # allow this host to respond to pings
-    networking.firewall.allowPing = true;
   };
 }

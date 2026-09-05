@@ -5,13 +5,11 @@
         PermitRootLogin = "no";
         KbdInteractiveAuthentication = false;
         PasswordAuthentication = false;
+        PubkeyAuthentication = true;
+        AuthenticationMethods = "publickey";
+        PermitEmptyPasswords = false;
+        HostbasedAuthentication = false;
       };
-      extraConfig = ''
-        PubkeyAuthentication yes
-        AuthenticationMethods publickey
-        PermitEmptyPasswords no
-        HostbasedAuthentication no
-      '';
     };
   };
 }

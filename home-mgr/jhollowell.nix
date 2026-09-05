@@ -10,7 +10,6 @@
 
   home.file.".vimrc".source = "${dotFileRepo}/.vimrc";
   home.file.".bashrc_gh".source = "${dotFileRepo}/.bashrc";
-  # home.file.".gitrc".source = "${dotFileRepo}/.gitrc";
 
   programs.git = {
     enable = true;
@@ -26,7 +25,7 @@
       aliases = {
         co = "checkout";
         cb = "checkout -b";
-        graph = "log --graph --abrev-commit --decorate";
+        graph = "log --graph --abbrev-commit --decorate";
       };
     };
   };

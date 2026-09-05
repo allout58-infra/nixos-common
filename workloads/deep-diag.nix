@@ -3,17 +3,14 @@
     ./diag.nix
   ];
   config = {
-    environment.systemPackages = with pkgs; [
+    environment.systemPackages = [
       # NETWORKING #
-      tcpdump
+      pkgs.tcpdump
       # HARDWARE #
-      usbutils
-      pciutils
+      pkgs.usbutils
+      pkgs.pciutils
     ];
     # add MTR and allow it to do all the permissions setup it needs to properly run
     programs.mtr.enable = true;
-
-    # allow this host to respond to pings
-    networking.firewall.allowPing = true;
   };
 }

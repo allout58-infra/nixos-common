@@ -6,8 +6,8 @@
   };
 
   # Install docker-compose
-  environment.systemPackages = with pkgs; [
-    docker-compose
+  environment.systemPackages = [
+    pkgs.docker-compose
   ];
 
   # Add the user 'jhollowell' to the 'docker' group
