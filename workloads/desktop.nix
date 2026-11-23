@@ -29,7 +29,12 @@
     firefox.enable = true;
     kdeconnect.enable = true;
     starship.enable = true;
-    command-not-found.enable = true;
+    # Every consumer of this module is a flake, and command-not-found needs
+    # programs.sqlite, which only ships in channel tarballs — never in a flake
+    # input of nixpkgs. Enabling it here makes evaluation fail on the missing
+    # dbPath. Hosts that want the feature should use programs.nix-index plus
+    # nix-index-database instead.
+    command-not-found.enable = false;
     appimage = {
       enable = true;
       binfmt = true;
