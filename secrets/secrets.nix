@@ -13,4 +13,5 @@ in {
   "cloudflare-dns-challenge.age".publicKeys = [inputs.nix-media inputs.min] ++ inputs.allUsers;
   "booklore-db.age".publicKeys = [inputs.nix-media] ++ inputs.allUsers;
   "restic-repo-password.age".publicKeys = [inputs.nix-media inputs.min] ++ inputs.allUsers;
+  "immich-frame-api-key.age".publicKeys = [inputs.nix-media] ++ inputs.allUsers;
 }
