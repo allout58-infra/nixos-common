@@ -8,9 +8,9 @@
 let
   inputs = import ./secret-inputs.nix;
 in {
-  "tailscale-auth.age".publicKeys = [inputs.nix-media] ++ inputs.allUsers;
+  "tailscale-auth.age".publicKeys = [inputs.nix-media inputs.min] ++ inputs.allUsers;
   "my-email.age".publicKeys = inputs.allSystems ++ inputs.allUsers;
-  "cloudflare-dns-challenge.age".publicKeys = [inputs.nix-media] ++ inputs.allUsers;
+  "cloudflare-dns-challenge.age".publicKeys = [inputs.nix-media inputs.min] ++ inputs.allUsers;
   "booklore-db.age".publicKeys = [inputs.nix-media] ++ inputs.allUsers;
-  "restic-repo-password.age".publicKeys = [inputs.nix-media] ++ inputs.allUsers;
+  "restic-repo-password.age".publicKeys = [inputs.nix-media inputs.min] ++ inputs.allUsers;
 }

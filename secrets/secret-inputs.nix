@@ -7,5 +7,9 @@ rec {
 
   nix-media = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMcsjNqTqFOGOb7S5pTkjq9VsgFFMqWpw1RIZNdUaMU";
 
-  allSystems = [nix-media];
+  # Public edge Linode (nixos-min). Generated off-host and installed via
+  # nixos-anywhere --extra-files, so secrets decrypt on first boot.
+  min = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO3fDX7Rw3p3/xCIaoFsvOwFZOrU8bjfVEGODhdYYy4z root@min";
+
+  allSystems = [nix-media min];
 }
