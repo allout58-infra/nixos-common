@@ -16,4 +16,7 @@ in {
   "immich-frame-api-key.age".publicKeys = [inputs.nix-media] ++ inputs.allUsers;
   # SSH identity nixos-media uses for restic over SFTP to the NAS `restic` user.
   "restic-ssh-key-media.age".publicKeys = [inputs.nix-media] ++ inputs.allUsers;
+  # Fastmail app password (SMTP) for nixos-media's failure alerts
+  # (workloads/alerts.nix). Just the password. min has its own, in nixos-min.
+  "fastmail-smtp-media.age".publicKeys = [inputs.nix-media] ++ inputs.allUsers;
 }

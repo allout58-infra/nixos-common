@@ -53,6 +53,7 @@
         ssh = import ./workloads/ssh.nix;
         plasma = import ./workloads/plasma.nix;
         docker = import ./workloads/docker.nix;
+        alerts = import ./workloads/alerts.nix;
       };
       secrets = import ./secrets/secrets-export.nix;
       secret-inputs = import ./secrets/secret-inputs.nix;
