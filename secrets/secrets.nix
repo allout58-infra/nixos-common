@@ -14,4 +14,6 @@ in {
   "booklore-db.age".publicKeys = [inputs.nix-media] ++ inputs.allUsers;
   "restic-repo-password.age".publicKeys = [inputs.nix-media inputs.min] ++ inputs.allUsers;
   "immich-frame-api-key.age".publicKeys = [inputs.nix-media] ++ inputs.allUsers;
+  # SSH identity nixos-media uses for restic over SFTP to the NAS `restic` user.
+  "restic-ssh-key-media.age".publicKeys = [inputs.nix-media] ++ inputs.allUsers;
 }
